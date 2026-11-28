@@ -222,3 +222,26 @@ See:
 - `docs/testing/thermal-guardian-production-integration.md`
 - `docs/testing/thermal-guardian-production-activation-pots.md`
 - `docs/testing/thermal-guardian-hardware-triggered-shutdown-test-plan-pots.md`
+
+## 2026-11-28 — Autonomous shutdown and local CPU mitigation
+
+Pots experienced a real autonomous Thermal Guardian shutdown
+following a 90 C CPU Core 8 and CPU package emergency.
+
+Authenticated IPC, independent deadline enforcement and
+authorized production poweroff were demonstrated successfully.
+
+Post-emergency administrator recovery remains required.
+
+A conditional, host-specific 4.0 GHz frequency restriction
+has been installed on Linux CPU 0 pending hardware maintenance
+and computational integrity assessment.
+
+Automatic frequency correction has passed both downward
+and upward override tests.
+
+This restriction is not a general BOINC or SableLinux policy.
+
+Detailed hardware maintenance journal:
+
+    docs/hardware/pots-z890-cpu-thermal-maintenance.md

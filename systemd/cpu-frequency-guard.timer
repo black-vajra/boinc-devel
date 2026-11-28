@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodically enforce CPU 0 frequency ceiling
+
+[Timer]
+OnBootSec=10s
+OnUnitInactiveSec=10s
+AccuracySec=1s
+Unit=cpu-frequency-guard.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,19 @@
+[Unit]
+Description=CPU 0 protective frequency ceiling
+After=systemd-modules-load.service
+Before=boinc-client.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/cpu-frequency-guard.sh
+TimeoutStartSec=10s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target
